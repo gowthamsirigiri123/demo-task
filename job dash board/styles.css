@@ -1,0 +1,780 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Sticky Header */
+.linkedin-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  gap: 20px;
+}
+.cmenu{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 6px 10px;
+    background: #c9d3dd;
+}
+
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0a66c2;
+}
+
+.logo span {
+  color: #000;
+}
+
+/* Menu */
+.menu-item {
+  position: relative;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Dropdown */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 30px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 160px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.menu-item:hover .dropdown {
+  display: block;
+}
+
+.dropdown a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.dropdown a:hover {
+  background: #f3f6f8;
+}
+
+/* Input with icon */
+.input-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 5px 8px;
+  background: #f3f6f8;
+  width: auto;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 5px;
+}
+
+.icon {
+  font-size: 14px;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.signin {
+  background: transparent;
+  border: 1px solid #0a66c2;
+  color: #0a66c2;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.join {
+  background: #0a66c2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.signin:hover {
+  background: rgba(10, 102, 194, 0.1);
+}
+
+.join:hover {
+  background: #004182;
+}
+
+
+/* hero section */
+
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url('https://img.freepik.com/premium-photo/business-meeting-manager-people-planning-management-speaking-financial-report-proposal-diversity-women-men-corporate-leader-laptop-documents-team-employee-feedback_590464-211952.jpg?semt=ais_hybrid&w=740&q=80') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.4));
+  top: 0;
+  left: 0;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.primary-btn {
+  background: #0a66c2;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #004182;
+}
+
+.secondary-btn {
+  background: transparent;
+  color: white;
+  padding: 12px 22px;
+  border: 1px solid white;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.secondary-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.stat h2 {
+  font-size: 28px;
+  margin: 0;
+  color: #0a66c2;
+}
+
+.stat p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+/* Companies */
+.companies p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.company-logos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.company-logos span {
+  background: rgba(255,255,255,0.1);
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.company-logos span:hover{
+    background: #376ca0;
+}
+/* apply secction */
+
+/* Card */
+.job-card {
+  background: #fff;
+  max-width: 100%;
+  padding: 20px;
+  margin: 40px 20px;
+}
+
+/* Header */
+.main{
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    
+} 
+.job-header1{
+    width: 70%;
+    padding: 20px 20px;
+     border: #c9d3dd solid 1px;
+    border-radius: 5px;
+} 
+}
+.img{
+    width: 30%;
+}
+.job-header {
+  display: flex;
+  gap: 15px;
+}
+
+/* Logo */
+.company-logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+}
+
+/* Info */
+.job-info h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.company {
+  margin: 5px 0;
+  color: #555;
+}
+
+.meta {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Hiring */
+.hiring {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.hiring img {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+}
+
+.hiring span {
+  font-size: 14px;
+  color: #0a66c2;
+  cursor: pointer;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.apply-btn {
+  background: #0a66c2;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background: #004182;
+}
+
+.save-btn {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Extra section */
+.job-extra {
+  margin-top: 20px;
+}
+
+.job-extra p {
+  color: #333;
+}
+
+.show-more {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: transparent;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Card Base */
+.right-panel > div {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+/* Match Score Circle */
+.circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 10px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  background: conic-gradient(#0a66c2 82%, #eee 0);
+}
+
+/* Bars */
+.bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+  height: 80px;
+  margin: 10px 0;
+}
+
+.bar {
+  width: 10px;
+  background: #ccc;
+  border-radius: 5px;
+}
+
+.bar.active {
+  background: #0a66c2;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.skills span {
+  background: #eef3f8;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* Buttons */
+.action-card button {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 8px;
+  border: none;
+  border-radius: 20px;
+  background: #0a66c2;
+  color: #fff;
+  cursor: pointer;
+}
+
+.action-card button:hover {
+  background: #004182;
+}
+
+/* section2 */
+.related-jobs {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.related-jobs h2 {
+  margin-bottom: 15px;
+}
+
+
+.job-scroll {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+
+.job-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.job-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* Mini Cards */
+.job-card-mini {
+  min-width: 200px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  flex-shrink: 0;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.job-card-mini:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.job-card-mini h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.job-card-mini p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.job-card-mini span {
+  font-size: 12px;
+  color: #888;
+}
+
+
+/* footer */
+.jobs-page {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background: #0a66c2;
+  color: #fff;
+}
+
+/* Job List */
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Job Item */
+.job-item {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.job-item:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.job-item h3 {
+  margin: 0;
+}
+
+.job-item p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.job-item span {
+  font-size: 12px;
+  color: #777;
+}
+/* bagr iamge */
+
+
+
+.job-banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Image full cover */
+.job-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay content */
+.banner-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  max-width: 600px;
+}
+
+/* Dark overlay effect */
+.job-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Keep text above overlay */
+.banner-overlay {
+  position: absolute;
+  z-index: 1;
+}
+
+/* Text */
+.banner-overlay h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.banner-overlay p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.banner-overlay button {
+  padding: 10px 20px;
+  background: #0a66c2;
+  border: none;
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.banner-overlay button:hover {
+  background: #004182;
+}
+
+/* bgr image */
+.job-banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+/* Image full cover */
+.job-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay content */
+.banner-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  max-width: 600px;
+}
+
+/* Dark overlay effect */
+.job-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Keep text above overlay */
+.banner-overlay {
+  position: absolute;
+  z-index: 1;
+}
+
+/* Text */
+.banner-overlay h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.banner-overlay p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.banner-overlay button {
+  padding: 10px 20px;
+  background: #0a66c2;
+  border: none;
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.banner-overlay button:hover {
+  background: #004182;
+}
+
+
+
+
+/* footer */
+
+.footer {
+  background: #0a66c2;
+  color: #fff;
+  margin-top: 40px;
+}
+
+/* Flex container */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+/* Each column */
+.footer-box {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-box h3 {
+  margin-bottom: 15px;
+}
+
+/* Social */
+.social-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.social-icons a {
+  text-decoration: none;
+  color: #fff;
+  opacity: 0.9;
+}
+
+.social-icons a:hover {
+  opacity: 1;
+}
+
+/* Map */
+.footer-box iframe {
+  width: 100%;
+  height: 150px;
+  border-radius: 8px;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 14px;
+}
